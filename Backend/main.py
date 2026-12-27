@@ -28,7 +28,7 @@ def add_features(d):
 
 df = pd.read_csv(DATA, parse_dates=["datetime"]).drop_duplicates("datetime")
 df = add_features(df.sort_values("datetime").reset_index(drop=True))
-
+df["humidity"] = df.humidity.replace(0, np.nan).ffill().bfill()
 
 def build_model():
     encoder = ColumnTransformer(
