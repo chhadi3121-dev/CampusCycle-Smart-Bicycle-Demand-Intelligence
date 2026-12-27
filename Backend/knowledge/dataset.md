@@ -1,4 +1,4 @@
-# Bike Sharing Demand dataset
+Bike Sharing Demand dataset
 
 The training data has hourly bike rental records from 2011-2012.
 
