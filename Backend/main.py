@@ -1,5 +1,6 @@
 import os
 from pathlib import Path
+from rag import router
 
 import numpy as np
 import pandas as pd
@@ -54,7 +55,7 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
+app.include_router(router)
 
 def means(d, key):
     g = d.groupby(key)["count"].mean().round(1)
