@@ -22,7 +22,7 @@ def get_index():
         elif path.suffix in (".txt", ".md"):
             docs += TextLoader(str(path), encoding="utf-8").load()
     splitter = RecursiveCharacterTextSplitter(chunk_size=700, chunk_overlap=100)
-    return FAISS.from_documents(splitter.split_documents(docs), FastEmbedEmbeddings())
+    return FAISS.from_documents(splitter.split_documents(docs), FastEmbedEmbeddings(batch_size=4, threads=1))
 
 
 @router.get("/api/ask")
