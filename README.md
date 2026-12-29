@@ -4,7 +4,8 @@ A bicycle-sharing analytics app that shows how time, weather, holidays and seaso
 
 ## Live Links
 - Dashboard: https://campuscycle-frontend.onrender.com
-- Backend API docs: https://campuscycle-backend-o5p5.onrender.com/docs
+- Backend: https://campuscycle-backend-o5p5.onrender.com
+- GitHub Repository: https://github.com/chhadi3121-dev/CampusCycle-Smart-Bicycle-Demand-Intelligence.git
 - LinkedIn post: https://lnkd.in/p/dtV-HznV
 
 ## Features
