@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Assistant from "./Assistant.jsx";
+import Simulator from "./Simulator.jsx";
 import { BarChart, Bar, LineChart, Line, XAxis, YAxis, Tooltip, Legend, CartesianGrid, ResponsiveContainer } from "recharts";
 
 const API = import.meta.env.VITE_API_URL || "http://localhost:8000";
@@ -152,6 +153,7 @@ export default function App() {
       )}
 
       <Predict />
+      <Simulator />
       <Assistant />
       <p>Linear Regression on the latest 20% of records: MAE {data.metrics.mae}, RMSE {data.metrics.rmse}, R² {data.metrics.r2}.</p>
     </main>
